@@ -1,2 +1,2 @@
 // Set by the release workflow, together with version.txt.
-let appVersion = "1.1.4"
+let appVersion = "1.1.5"

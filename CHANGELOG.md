@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.5](https://github.com/SkeLLLa/quartz-drop/compare/v1.1.4...v1.1.5) - 2026-11-30
+
+### Other
+
+- *(deps)* bump the all-actions group with 3 updates
 ## [1.1.4](https://github.com/SkeLLLa/quartz-drop/compare/v1.1.3...v1.1.4) - 2026-11-15
 
 ### Other
