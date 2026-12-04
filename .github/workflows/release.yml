@@ -69,7 +69,7 @@ jobs:
           persist-credentials: false
 
       - name: Install tools (mise.toml)
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
 
       - name: Run checks
         run: mise run check
@@ -102,7 +102,7 @@ jobs:
           persist-credentials: false
 
       - name: Install git-cliff
-        uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+        uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
         with:
           tool: git-cliff@2.14.2
 
@@ -212,7 +212,7 @@ jobs:
           fi
 
       - name: Install tools (mise.toml)
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
 
       - name: Show toolchain
         run: swift --version
@@ -510,7 +510,7 @@ jobs:
       # arch). The command is the bundle's executable; the bundle itself is an app resource.
       - name: Sign packslip manifest
         id: packslip
-        uses: jdx/packslip@e0340e0c1d10c90a434de2b90f3a1ba345923564 # v1.11.4
+        uses: jdx/packslip@9d5b1c469ba90d26b6dbd0a0162e84a95da524d5 # v1.11.5
         with:
           download: quartz-drop-*-macos-universal.tar.gz
           bin: quartz-drop=QuartzDrop.app/Contents/MacOS/quartz-drop
@@ -565,7 +565,7 @@ jobs:
       PACKSLIP_PIN: ${{ vars.PACKSLIP_PIN }}
     steps:
       - name: Install packslip
-        uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+        uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
         with:
           tool: packslip@1.6.0
 

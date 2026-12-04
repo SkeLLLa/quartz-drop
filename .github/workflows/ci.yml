@@ -92,7 +92,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools (mise.toml)
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
       - name: Show toolchain
         run: swift --version
       - name: Cache SwiftPM build
@@ -117,7 +117,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools (mise.toml)
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
       - name: Show toolchain
         run: swift --version
       # The same two steps as the release build, ad hoc: CI never sees the signing key.
